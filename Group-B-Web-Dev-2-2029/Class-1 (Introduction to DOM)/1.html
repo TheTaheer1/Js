@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button>SayHello</button>
+
+    <script>
+      // Select the button element from the page
+      const btn = document.querySelector("button");
+      console.log(btn); // Log the button element to the console
+
+      // Add a click event listener to the button
+      btn.addEventListener("click", function () {
+        // Create an <h4> element
+        const heading = document.createElement("h4");
+
+        // Set the text of the new <h4> element
+        heading.innerText = "Hello";
+
+        // Select the body element to append the heading
+        const body = document.querySelector("body");
+
+        // Add the <h4> element to the body (shows "Hello" on page when clicked)
+        body.appendChild(heading);
+      });
+    </script>
+  </body>
+</html>
